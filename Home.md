@@ -11,10 +11,6 @@ See the [INSTALL.md](INSTALL.md) document for requirements and instructions on h
 * [OpenSOC Streaming](https://github.com/OpenSOC/opensoc-streaming) -- Storm topologies and attributes for
 streaming, enriching, indexing, and storing telemetry in Hadoop
 
-* [OpenSOC-aggregation](https://github.com/OpenSOC/opensoc-aggregation) -- Aggregation bolts, jobs, Hive UDFs, plumbing, et al
-
-* [OpenSOC-platform](https://github.com/OpenSOC/opensoc-platform) -- Scripts to build and deploy OpenSOC
-
 * [Opensoc-ui](https://github.com/OpenSOC/opensoc-ui) -- User interface for investigations into OpenSOC data
 
 # Contributing to OpenSOC
