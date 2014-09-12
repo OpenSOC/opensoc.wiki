@@ -2,17 +2,28 @@
 
 Thank you deeply for your interest in contributing to the OpenSOC project!
 
+## Objective
+
+The OpenSOC project is a collaborative open source development project dedicated to providing an extensible and scalable advanced security analytics tool.  It has strong foundations in the Apache Hadoop Framework and values collaboration for high-quality community-based open source development.  
+
+The OpenSOC project has the following goals:
+
+- To provide a collaborative open source community for development of an extensible and scalable advanced security analytics tool
+
+- To encourage open communication for additional features and identification of deficiencies for a stable and functionally usable tool
+
+- To identify key feature enhancements to drive technology efforts around efficient security analytics
+
+The OpenSOC project welcomes participation from all people and organizations for development, enhancements, and/or implementation support.  
+
+# Structure
+
 OpenSOC is structured into multiple modules:
 
 * [OpenSOC-streaming](https://github.com/OpenSOC/opensoc-streaming) -- Storm topologies and attributes for
 streaming, enriching, indexing, and storing telemetry in Hadoop
 
-* [OpenSOC-aggregation](https://github.com/OpenSOC/opensoc-aggregation) -- Aggregation bolts, jobs, Hive UDFs, plumbing, et al
-
-* [OpenSOC-platform](https://github.com/OpenSOC/opensoc-platform) -- Scripts to build and deploy OpenSOC
-
 * [Opensoc-ui](https://github.com/OpenSOC/opensoc-ui) -- User interface for investigations into OpenSOC data
-
 
 Have you found a bug? Use the issue tracker in the relevant sub-project or open in the primary project
 [issue tracker](https://github.com/OpenSOC/opensoc/issues). One of the project wranglers will review
