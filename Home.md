@@ -2,10 +2,6 @@
 
 OpenSOC is composed of multiple repositories that together produce a high speed data collection and analytics engine which can be used to support a Security Operations Center.
 
-# Installation
-
-See the [INSTALL.md](INSTALL.md) document for requirements and instructions on how to deploy OpenSOC on your own Hadoop cluster.
-
 # Modules
 
 * [OpenSOC Streaming](https://github.com/OpenSOC/opensoc-streaming) -- Storm topologies and attributes for
