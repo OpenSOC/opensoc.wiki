@@ -62,6 +62,6 @@ detailed a report the easier it will be to discover a solution.
 * **Don't** Report duplicate issues in or across the issue trackers. We can move issues around to
 the correct repository if necessary.
 
-If you need more guidance feel free to e-mail the OpenSOC wranglers at opensoc-github@external.cisco.com, via our public [Google Group](http://groups.google.com/forum/#!forum/opensoc), or ask your question on the [Freenode IRC channel](https://webchat.freenode.net/?channels=%23opensoc&uio=d4).
+If you need more guidance head over to our public [Google Group](http://groups.google.com/forum/#!forum/opensoc), or ask your question on the [Freenode IRC channel](https://webchat.freenode.net/?channels=%23opensoc&uio=d4).
 
 *Thank You* for reading this far and investing in making OpenSOC better. We appreciate any and all contributions!
